@@ -139,10 +139,10 @@ A python pipeline that cleans transaction records, quarantine invalid records an
 
 ```python
 if row_count!=total_reconciled:
-   print(f"MISMATCH. Total rows in raw data {row_count} is not eqaul to Total reconciled rows {total_reconciled}.")
+   print(f"MISMATCH. Total rows in raw data {row_count} is not equal to Total reconciled rows {total_reconciled}.")
 
 else:  
-   print(f"MATCH. Total rows in raw data {row_count} is eqaul to Total reconciled rows {total_reconciled}.")
+   print(f"MATCH. Total rows in raw data {row_count} is equal to Total reconciled rows {total_reconciled}.")
 ```
 
 #### OUTPUT:
@@ -155,7 +155,7 @@ Number of duplicate rows:25.
 
 Total clean rows:444.
 
-MATCH. Total rows in raw data 525 is eqaul to Total reconciled rows 525.
+MATCH. Total rows in raw data 525 is equal to Total reconciled rows 525.
 
 ---
 
