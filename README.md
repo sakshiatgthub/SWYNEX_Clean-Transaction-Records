@@ -16,7 +16,7 @@ A python pipeline that cleans transaction records, quarantine invalid records an
 
 ---
 
-## Delivarables
+## Deliverables
 
 --- 'retail-sales-clean.csv' : includes all valid non returned records.
 
